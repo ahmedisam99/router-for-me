@@ -22,6 +22,7 @@ import {
 } from '@/features/plugins/providerLogos';
 import { MainRoutes } from '@/router/MainRoutes';
 import { authFilesApi, pluginsApi } from '@/services/api';
+import { IconChartColumn } from '@/components/ui/extraIcons';
 import {
   IconSidebarAuthFiles,
   IconSidebarConfig,
@@ -35,6 +36,8 @@ import {
   IconSidebarRouting,
   IconSidebarSystem,
   IconChevronDown,
+  IconModelCluster,
+  IconKey,
 } from '@/components/ui/icons';
 import { INLINE_LOGO_JPEG } from '@/assets/logoInline';
 import {
@@ -72,6 +75,9 @@ const sidebarIcons: Record<string, ReactNode> = {
   config: <IconSidebarConfig size={18} />,
   logs: <IconSidebarLogs size={18} />,
   system: <IconSidebarSystem size={18} />,
+  stats: <IconChartColumn size={18} />,
+  models: <IconModelCluster size={18} />,
+  keys: <IconKey size={18} />,
 };
 
 interface SidebarNavLinkItem {
@@ -628,6 +634,12 @@ export function MainLayout() {
           metaKey: 'nav_meta.dashboard',
           icon: sidebarIcons.dashboard,
         },
+        {
+          path: '/system',
+          labelKey: 'nav.info',
+          metaKey: 'nav_meta.system_info',
+          icon: sidebarIcons.system,
+        },
         ...(!isApiKeyFunConfigured ? [quickStartNavItem] : []),
       ],
     },
@@ -653,10 +665,10 @@ export function MainLayout() {
           icon: sidebarIcons.authFiles,
         },
         {
-          path: '/oauth',
-          labelKey: 'nav.oauth',
-          metaKey: 'nav_meta.oauth',
-          icon: sidebarIcons.oauth,
+          path: '/models',
+          labelKey: 'nav.models',
+          metaKey: 'nav_meta.models',
+          icon: sidebarIcons.models,
         },
         {
           path: '/routing',
@@ -664,6 +676,7 @@ export function MainLayout() {
           metaKey: 'nav_meta.routing',
           icon: sidebarIcons.routing,
         },
+        { path: '/keys', labelKey: 'nav.keys', metaKey: 'nav_meta.keys', icon: sidebarIcons.keys },
         ...(isApiKeyFunConfigured ? [quickStartNavItem] : []),
       ],
     },
@@ -671,6 +684,12 @@ export function MainLayout() {
       id: 'observe',
       labelKey: 'nav_groups.observe',
       items: [
+        {
+          path: '/stats',
+          labelKey: 'nav.stats',
+          metaKey: 'nav_meta.stats',
+          icon: sidebarIcons.stats,
+        },
         {
           path: '/quota',
           labelKey: 'nav.quota_management',
@@ -705,12 +724,6 @@ export function MainLayout() {
               },
             ]
           : []),
-        {
-          path: '/system',
-          labelKey: 'nav.system_info',
-          metaKey: 'nav_meta.system_info',
-          icon: sidebarIcons.system,
-        },
       ],
     },
     ...(pluginPageNavItems.length > 0

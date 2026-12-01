@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "stats": "Thống kê",
+    "models": "Mô hình",
+    "keys": "Khóa",
+    "info": "Thông tin"
+  },
+  "nav_meta": {
+    "stats": "Yêu cầu, token & lỗi",
+    "models": "Bản đồ mô hình & bí danh",
+    "keys": "Khóa client, ngân sách và quy tắc"
+  },
+  "credentials": {
+    "strategy": {
+      "fill-first": "Lấp đầy trước",
+      "round-robin": "Xoay vòng",
+      "weighted-round-robin": "Xoay vòng có trọng số"
+    },
+    "kind": {
+      "apikey": "Khóa API"
+    },
+    "add_oauth": "Đăng nhập",
+    "add_import": "Nhập"
+  },
+  "model_map": {
+    "title": "Mô hình",
+    "count_other": "{{count}} mô hình",
+    "alias": "bí danh",
+    "search": "Tìm mô hình",
+    "aliases_only": "Chỉ bí danh",
+    "oauth_exclusions": "Loại trừ OAuth",
+    "empty": "Không có mô hình",
+    "no_match": "Không có mô hình phù hợp",
+    "alias_count_other": "{{count}} mô hình có bí danh",
+    "inactive_count_other": "{{count}} không hoạt động"
+  },
+  "stats_page": {
+    "title": "Thống kê",
+    "range": "Khoảng thời gian",
+    "ranges": {
+      "24h": "24 giờ",
+      "7d": "7 ngày",
+      "30d": "30 ngày",
+      "90d": "90 ngày"
+    },
+    "requests": "Yêu cầu",
+    "success_rate": "Tỷ lệ thành công",
+    "failed_count_other": "{{count}} thất bại",
+    "tokens": "Token",
+    "tokens_detail": "{{input}} vào · {{output}} ra",
+    "tokens_summary": "{{total}} token trong khoảng này",
+    "latency": "Độ trễ TB",
+    "ttft": "Token đầu {{value}}",
+    "breakdown": "Chi tiết",
+    "dimensions": {
+      "model": "Mô hình",
+      "credential": "Thông tin xác thực",
+      "apiKey": "Khóa client",
+      "provider": "Nhà cung cấp"
+    },
+    "input": "Vào",
+    "output": "Ra",
+    "cached": "Bộ nhớ đệm",
+    "no_requests": "Không có yêu cầu trong khoảng này",
+    "failures": "Lỗi gần đây",
+    "no_failures": "Không có lỗi trong khoảng này",
+    "time": "Thời gian",
+    "status": "Trạng thái",
+    "message": "Thông báo",
+    "no_key": "Không có khóa",
+    "plugin_missing": "Chưa cài plugin thống kê sử dụng"
+  },
+  "models_page": {
+    "add_alias": "Thêm bí danh",
+    "edit_alias": "Sửa bí danh",
+    "delete_alias": "Xóa bí danh",
+    "delete_alias_confirm": "Xóa bí danh {{alias}}?",
+    "alias": "Bí danh",
+    "upstream": "Mô hình thượng nguồn",
+    "applies_to": "Áp dụng cho",
+    "scope_channel": "Tất cả tài khoản {{provider}}",
+    "keep_original": "Giữ cả tên gốc",
+    "force_mapping": "Ghi bí danh làm tên mô hình trong phản hồi",
+    "restricts_key": "Khóa này sau đó chỉ phục vụ các mô hình được liệt kê",
+    "oauth_alias_editor": "Trình sửa bí danh OAuth",
+    "status": {
+      "disabled": "Đã tắt",
+      "not-served": "Không được phục vụ"
+    },
+    "tags": {
+      "channel": "Tất cả {{provider}}",
+      "file": "Tài khoản này",
+      "key": "Khóa này",
+      "both_names": "Cả hai tên",
+      "alias_only": "Chỉ bí danh",
+      "force_mapping": "Phản hồi ghi bí danh"
+    }
+  },
+  "home": {
+    "last_24h": "24 giờ qua",
+    "open_stats": "Mở thống kê",
+    "client_keys": "Khóa API của client",
+    "quota_eyebrow": "Hạn mức",
+    "quota_title": "Khi nào hạn mức phục hồi"
+  },
+  "keys_page": {
+    "title": "Khóa",
+    "on_count": "{{on}}/{{total}} đang bật",
+    "add_key": "Thêm khóa",
+    "tabs": {
+      "keys": "Khóa",
+      "profiles": "Hồ sơ",
+      "prices": "Giá"
+    },
+    "empty": "Chưa có khóa",
+    "copy": "Sao chép {{name}}",
+    "enabled": "Bật {{name}}",
+    "edit": "Sửa {{name}}",
+    "delete": "Xóa {{name}}",
+    "profile_of": "Hồ sơ của {{name}}",
+    "no_profile": "Không có hồ sơ",
+    "windows": {
+      "5h": "5 giờ",
+      "day": "24 giờ",
+      "week": "7 ngày",
+      "month": "30 ngày"
+    },
+    "window_budgets": {
+      "5h": "5 giờ qua",
+      "day": "24 giờ qua",
+      "week": "7 ngày qua",
+      "month": "30 ngày qua"
+    },
+    "blocked": "Đã chặn: vượt ngân sách",
+    "over_budget": "Vượt ngân sách",
+    "last_used": "Dùng {{time}}",
+    "never_used": "Chưa dùng",
+    "name": "Tên",
+    "budgets": "Ngân sách (USD)",
+    "when_over": "Khi vượt ngân sách",
+    "over_block": "Chặn yêu cầu",
+    "over_warn": "Cho qua và đánh dấu",
+    "invalid_amount": "Số tiền không hợp lệ",
+    "name_not_saved": "Chưa lưu được tên",
+    "delete_title": "Xóa khóa",
+    "delete_confirm": "Xóa {{name}}?",
+    "key_exists": "Khóa đã tồn tại",
+    "profiles_empty": "Chưa có hồ sơ",
+    "add_profile": "Thêm hồ sơ",
+    "edit_profile": "Sửa hồ sơ",
+    "delete_profile": "Xóa hồ sơ",
+    "delete_profile_confirm": "Xóa {{name}}?",
+    "used_by_other": "{{count}} khóa",
+    "no_rules": "Không có quy tắc",
+    "rule_blocked": "chặn",
+    "rules": "Quy tắc",
+    "rule": "Quy tắc {{n}}",
+    "add_rule": "Thêm quy tắc",
+    "move_rule_up": "Đưa quy tắc {{n}} lên",
+    "move_rule_down": "Đưa quy tắc {{n}} xuống",
+    "delete_rule": "Xóa quy tắc {{n}}",
+    "models": "Mô hình",
+    "model_n": "Mô hình {{n}}",
+    "add_model": "Thêm mô hình",
+    "remove_model": "Bỏ mô hình {{n}}",
+    "effort": "Mức suy luận",
+    "any_effort": "Bất kỳ",
+    "action": "Hành động",
+    "action_block": "Chặn",
+    "action_redirect": "Chuyển hướng",
+    "redirect_model": "Chuyển sang mô hình",
+    "redirect_effort": "Chuyển sang mức suy luận",
+    "keep": "Giữ nguyên",
+    "profile_errors": {
+      "name": "Cần có tên",
+      "name_taken": "Tên đã được dùng",
+      "models": "Quy tắc {{rule}} chưa có mô hình",
+      "target": "Quy tắc {{rule}} chưa có đích chuyển hướng"
+    },
+    "per_million": "USD cho 1 triệu token",
+    "price_source": "{{name}} · cập nhật {{time}}",
+    "refresh_prices": "Làm mới giá",
+    "unpriced_other": "{{count}} chưa có giá",
+    "prices_empty": "Không có mô hình",
+    "model": "Mô hình",
+    "input": "Vào",
+    "output": "Ra",
+    "cache_read": "Đọc bộ nhớ đệm",
+    "cache_write": "Ghi bộ nhớ đệm",
+    "origin": "Nguồn",
+    "origins": {
+      "imported": "Nhập",
+      "override": "Tùy chỉnh",
+      "none": "Không có"
+    },
+    "reset_price": "Đặt lại"
+  }
+}
